@@ -1,0 +1,15 @@
+# Godot 4 cache / generated imports
+.godot/
+
+# Local build output
+build/
+*.pck
+*.zip
+
+# Unrelated local tooling / large build artifacts
+signal-client/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.tmp
